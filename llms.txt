@@ -1,0 +1,3 @@
+# openjev-local-notes
+
+Explain-only notes and own launcher glue. Upstream project is third-party; see README.md for attribution and links. No upstream code or weights are included.
